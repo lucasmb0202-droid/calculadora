@@ -1,44 +1,30 @@
+/* Centralização da página */
 body {
-    margin: 0;
-    height: 100vh;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    background-color: #f0f0f0;
-
-    font-family: Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: radial-gradient(circle, #057b18, #0e5c19, #113e16, #0f2310, #010201);
+  font-family: Arial, sans-serif;
 }
 
-
+/* Container principal da calculadora */
 .calculadora {
-
-    background-color: #222;
-
-    padding: 20px;
-
-    border-radius: 10px;
-
-    width: 260px;
+  background-color: #222;
+  padding: 20px;
+  border-radius: 10px;
+  width: 260px;
 }
 
-
+/* Display/visor da calculadora */
 .visor {
-
-    background-color: #000;
-
-    color: #0f0;
-
-    font-size: 32px;
-
-    padding: 10px;
-
-    text-align: right;
-
-    margin-bottom: 10px;
-
-    border-radius: 5px;
-
-    min-height: 40px;
+  background-color: #000;
+  color: #0f0; /* Verde matrix */
+  font-size: 32px;
+  padding: 10px;
+  text-align: right;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  min-height: 40px;
 }
